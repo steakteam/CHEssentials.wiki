@@ -6,7 +6,7 @@ classes/commands 폴더에 있는 skull.ms 파일을 복붙하여서 명령어 �
 
 예)
 
-#aliases: gm
+<nowiki>#aliases: gm</nowiki>
 proc(_execute, @command, ~~~~~
 ~~~~
 ...
